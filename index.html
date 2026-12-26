@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self'; connect-src 'self' https://geocoding-api.open-meteo.com; manifest-src 'self'; worker-src 'self'; base-uri 'none'; form-action 'none'">
+<title>Vedic Wheel</title>
+<meta name="description" content="A live Vedic birth chart that runs on your phone, also without internet.">
+<meta name="robots" content="noindex">
+<meta name="referrer" content="no-referrer">
+<meta name="format-detection" content="telephone=no,date=no,address=no,email=no">
+<meta name="theme-color" media="(prefers-color-scheme: light)" content="#FFB627">
+<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#110D38">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Vedic Wheel">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<link rel="apple-touch-icon" href="icons/icon-180.png">
+<link rel="icon" type="image/png" sizes="32x32" href="icons/icon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="icons/icon-192.png">
+<link rel="apple-touch-startup-image" media="(device-width:375px) and (device-height:667px) and (-webkit-device-pixel-ratio:2) and (orientation:portrait) and (prefers-color-scheme:light)" href="splash/375x667@2-light.png">
+<link rel="apple-touch-startup-image" media="(device-width:375px) and (device-height:667px) and (-webkit-device-pixel-ratio:2) and (orientation:portrait) and (prefers-color-scheme:dark)" href="splash/375x667@2-dark.png">
+<link rel="apple-touch-startup-image" media="(device-width:414px) and (device-height:736px) and (-webkit-device-pixel-ratio:3) and (orientation:portrait) and (prefers-color-scheme:light)" href="splash/414x736@3-light.png">
+<link rel="apple-touch-startup-image" media="(device-width:414px) and (device-height:736px) and (-webkit-device-pixel-ratio:3) and (orientation:portrait) and (prefers-color-scheme:dark)" href="splash/414x736@3-dark.png">
+<link rel="apple-touch-startup-image" media="(device-width:375px) and (device-height:812px) and (-webkit-device-pixel-ratio:3) and (orientation:portrait) and (prefers-color-scheme:light)" href="splash/375x812@3-light.png">
+<link rel="apple-touch-startup-image" media="(device-width:375px) and (device-height:812px) and (-webkit-device-pixel-ratio:3) and (orientation:portrait) and (prefers-color-scheme:dark)" href="splash/375x812@3-dark.png">
+<link rel="apple-touch-startup-image" media="(device-width:414px) and (device-height:896px) and (-webkit-device-pixel-ratio:2) and (orientation:portrait) and (prefers-color-scheme:light)" href="splash/414x896@2-light.png">
+<link rel="apple-touch-startup-image" media="(device-width:414px) and (device-height:896px) and (-webkit-device-pixel-ratio:2) and (orientation:portrait) and (prefers-color-scheme:dark)" href="splash/414x896@2-dark.png">
+<link rel="apple-touch-startup-image" media="(device-width:414px) and (device-height:896px) and (-webkit-device-pixel-ratio:3) and (orientation:portrait) and (prefers-color-scheme:light)" href="splash/414x896@3-light.png">
+<link rel="apple-touch-startup-image" media="(device-width:414px) and (device-height:896px) and (-webkit-device-pixel-ratio:3) and (orientation:portrait) and (prefers-color-scheme:dark)" href="splash/414x896@3-dark.png">
+<link rel="apple-touch-startup-image" media="(device-width:390px) and (device-height:844px) and (-webkit-device-pixel-ratio:3) and (orientation:portrait) and (prefers-color-scheme:light)" href="splash/390x844@3-light.png">
+<link rel="apple-touch-startup-image" media="(device-width:390px) and (device-height:844px) and (-webkit-device-pixel-ratio:3) and (orientation:portrait) and (prefers-color-scheme:dark)" href="splash/390x844@3-dark.png">
+<link rel="apple-touch-startup-image" media="(device-width:428px) and (device-height:926px) and (-webkit-device-pixel-ratio:3) and (orientation:portrait) and (prefers-color-scheme:light)" href="splash/428x926@3-light.png">
+<link rel="apple-touch-startup-image" media="(device-width:428px) and (device-height:926px) and (-webkit-device-pixel-ratio:3) and (orientation:portrait) and (prefers-color-scheme:dark)" href="splash/428x926@3-dark.png">
+<link rel="apple-touch-startup-image" media="(device-width:393px) and (device-height:852px) and (-webkit-device-pixel-ratio:3) and (orientation:portrait) and (prefers-color-scheme:light)" href="splash/393x852@3-light.png">
+<link rel="apple-touch-startup-image" media="(device-width:393px) and (device-height:852px) and (-webkit-device-pixel-ratio:3) and (orientation:portrait) and (prefers-color-scheme:dark)" href="splash/393x852@3-dark.png">
+<link rel="apple-touch-startup-image" media="(device-width:430px) and (device-height:932px) and (-webkit-device-pixel-ratio:3) and (orientation:portrait) and (prefers-color-scheme:light)" href="splash/430x932@3-light.png">
+<link rel="apple-touch-startup-image" media="(device-width:430px) and (device-height:932px) and (-webkit-device-pixel-ratio:3) and (orientation:portrait) and (prefers-color-scheme:dark)" href="splash/430x932@3-dark.png">
+<link rel="apple-touch-startup-image" media="(device-width:402px) and (device-height:874px) and (-webkit-device-pixel-ratio:3) and (orientation:portrait) and (prefers-color-scheme:light)" href="splash/402x874@3-light.png">
+<link rel="apple-touch-startup-image" media="(device-width:402px) and (device-height:874px) and (-webkit-device-pixel-ratio:3) and (orientation:portrait) and (prefers-color-scheme:dark)" href="splash/402x874@3-dark.png">
+<link rel="apple-touch-startup-image" media="(device-width:440px) and (device-height:956px) and (-webkit-device-pixel-ratio:3) and (orientation:portrait) and (prefers-color-scheme:light)" href="splash/440x956@3-light.png">
+<link rel="apple-touch-startup-image" media="(device-width:440px) and (device-height:956px) and (-webkit-device-pixel-ratio:3) and (orientation:portrait) and (prefers-color-scheme:dark)" href="splash/440x956@3-dark.png">
+<link rel="apple-touch-startup-image" media="(device-width:420px) and (device-height:912px) and (-webkit-device-pixel-ratio:3) and (orientation:portrait) and (prefers-color-scheme:light)" href="splash/420x912@3-light.png">
+<link rel="apple-touch-startup-image" media="(device-width:420px) and (device-height:912px) and (-webkit-device-pixel-ratio:3) and (orientation:portrait) and (prefers-color-scheme:dark)" href="splash/420x912@3-dark.png">
+<link rel="stylesheet" href="app.css">
+<script src="app.js" defer></script>
+</head>
+<body>
+<noscript><p style="padding:24px;font-size:18px">Vedic Wheel needs JavaScript. Turn it on in your browser's settings and open the page again.</p></noscript>
+<div class="app" id="app">
+  <header class="top">
+    <button class="who" id="hd-who" aria-label="People"></button>
+    <div class="top-date"><b id="hd-date"></b><span id="hd-time"></span></div>
+    <button class="live" id="hd-live" aria-label="Return to the live sky"><i></i><span>Live</span></button>
+    <button class="round" id="hd-about" aria-label="How this works">?</button>
+  </header>
+  <div class="pswitch" id="pswitch" role="group" aria-label="Whose chart" hidden></div>
+  <div class="viewbar" id="viewbar" hidden><span class="grow" id="viewbar-text"></span><button class="btn" data-view="">Main chart</button></div>
+  <main id="main">
+    <section id="v-sky" class="view">
+      <h1 class="sr">Live birth chart</h1>
+      <div class="card" id="daycard"></div>
+      <div class="boardwrap" id="boardwrap"><div class="board" id="board"></div>
+        <button class="round tmb" id="tm-play" aria-label="Play time forward"><svg class="i-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.2v13.6L19 12z" fill="currentColor" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg><svg class="i-pause" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.5 6v12M15.5 6v12" stroke="currentColor" stroke-width="4" stroke-linecap="round"/></svg></button>
+        <button class="round tmb" id="tm-speed" hidden></button></div>
+      <div class="legend" id="legend"></div>
+      <div class="card" id="tm">
+        <div class="tm-top"><div class="grow"><span class="tm-when" id="tm-when"></span><span class="sub" id="tm-off"></span></div><label class="chip datechip"><span class="sr">Go to a date</span><input type="date" id="tm-date"></label></div>
+        <label class="sr" for="tm-range">Travel in time, in days from today</label>
+        <input type="range" id="tm-range" min="-180" max="730" step="1" value="0">
+        <div class="steps">
+          <div class="step" role="group" aria-label="One day"><button data-step="d-1" aria-label="Back one day">−</button><span>Day</span><button data-step="d1" aria-label="Forward one day">+</button></div>
+          <div class="step" role="group" aria-label="One week"><button data-step="d-7" aria-label="Back one week">−</button><span>Week</span><button data-step="d7" aria-label="Forward one week">+</button></div>
+          <div class="step" role="group" aria-label="One month"><button data-step="m-1" aria-label="Back one month">−</button><span>Month</span><button data-step="m1" aria-label="Forward one month">+</button></div>
+          <div class="step" role="group" aria-label="One year"><button data-step="y-1" aria-label="Back one year">−</button><span>Year</span><button data-step="y1" aria-label="Forward one year">+</button></div>
+        </div>
+        <div class="chips" id="tm-jumps" style="margin-top:10px"></div>
+      </div>
+      <div class="card" id="plain"></div>
+      <div class="card" id="heads"></div>
+      <div class="card" id="guide"></div>
+      <div class="card" id="chapter"></div>
+      <div class="card" id="meters"></div>
+      <div class="card" id="table"></div>
+    </section>
+    <section id="v-windows" class="view" hidden></section>
+    <section id="v-planets" class="view" hidden></section>
+    <section id="v-life" class="view" hidden></section>
+    <section id="v-health" class="view" hidden></section>
+    <section id="v-ask" class="view" hidden></section>
+  </main>
+  <div class="ibar" id="ibar" hidden><img src="icons/icon-180.png" width="34" height="34" alt=""><b class="grow">Put this on your Home Screen</b><button class="btn primary" data-vw="install">How</button><button class="x" data-vw="later" aria-label="Not now">×</button></div>
+  <div class="upbar" id="upbar" hidden><b class="grow">A newer version is ready</b><button class="btn primary" data-vw="swap">Update</button></div>
+  <nav class="tabs" aria-label="Sections">
+    <button data-tab="sky"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="3.5"/><path d="M12 3v3M12 18v3M3 12h3M18 12h3"/></svg>Sky</button>
+    <button data-tab="windows"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15" rx="3"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg>Windows</button>
+    <button data-tab="planets"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 4h12l3.5 5L12 20.5 2.5 9z"/><path d="M2.5 9h19M9 4 7.5 9 12 20.5 16.5 9 15 4"/></svg>Planets</button>
+    <button data-tab="life"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="2"/><rect x="13.5" y="3.5" width="7" height="7" rx="2"/><rect x="3.5" y="13.5" width="7" height="7" rx="2"/><rect x="13.5" y="13.5" width="7" height="7" rx="2"/></svg>Life</button>
+    <button data-tab="health"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20.5s-8-4.7-9.2-10C2 6.9 4.3 4 7.4 4c2 0 3.5 1 4.6 2.6C13.1 5 14.6 4 16.6 4c3.1 0 5.4 2.9 4.6 6.5-1.2 5.3-9.2 10-9.2 10z"/><path d="M4 12h3.5l1.5-3 3 6 1.5-3H20"/></svg>Health</button>
+    <button data-tab="ask"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5.5h16A1.5 1.5 0 0 1 21.5 7v9a1.5 1.5 0 0 1-1.5 1.5H10L5.5 21v-3.5H4A1.5 1.5 0 0 1 2.5 16V7A1.5 1.5 0 0 1 4 5.5z"/></svg>Ask</button>
+  </nav>
+  <div class="note" id="note" role="status" hidden></div>
+  <div class="scrim" id="scrim" hidden></div>
+  <div class="sheet" id="sheet" role="dialog" aria-modal="true" aria-labelledby="sheet-title" tabindex="-1" hidden>
+    <div class="sheet-head"><div class="grab" aria-hidden="true"></div><button class="round back" id="sheet-back" aria-label="Back" hidden><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button><div class="grow" id="sheet-head"></div><button class="round" id="sheet-close" aria-label="Close">×</button></div>
+    <div class="sheet-body" id="sheet-body"></div>
+  </div>
+</div>
+</body>
+</html>

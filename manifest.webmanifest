@@ -1,0 +1,52 @@
+{
+ "id": "./",
+ "name": "Vedic Wheel",
+ "short_name": "Vedic Wheel",
+ "description": "A live Vedic birth chart that runs on your phone, also without internet.",
+ "lang": "en",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "orientation": "portrait",
+ "background_color": "#FFB627",
+ "theme_color": "#FFB627",
+ "categories": [
+  "lifestyle"
+ ],
+ "icons": [
+  {
+   "src": "icons/icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "icons/icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  },
+  {
+   "src": "icons/maskable-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ],
+ "shortcuts": [
+  {
+   "name": "Windows",
+   "url": "./?go=windows"
+  },
+  {
+   "name": "Planets",
+   "url": "./?go=planets"
+  },
+  {
+   "name": "Life",
+   "url": "./?go=life"
+  },
+  {
+   "name": "Ask",
+   "url": "./?go=ask"
+  }
+ ]
+}
