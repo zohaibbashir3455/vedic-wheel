@@ -559,6 +559,46 @@ h4.ock{font-size:16.5px;margin-top:16px;padding-top:12px;border-top:1.5px dashed
 .tk>.lens2+.say-card{margin-top:13px}
 .doors .chip{min-height:42px}
 .talkbtns .btn{min-height:46px}
+/* ---- which houses are switched on: the lamps on the ring, the key under the wheel, the card, the house page, the square chart and the Life list ---- */
+@media (prefers-reduced-motion:no-preference){@keyframes lampOn{0%{opacity:0}35%{opacity:1}52%{opacity:.45}100%{opacity:1}}.lamp{animation:lampOn .75s ease-out both}}
+.lp,.legend i.lp{display:inline-block;flex:none;width:26px;height:15px;border-radius:5px;border:2px solid #1D1650;background:#2F2785;position:relative;font-style:normal}
+.lp.on,.legend i.lp.on{background:#FFC64A;box-shadow:0 0 0 1.5px #FFF3CF,0 0 8px 3px rgba(255,214,110,.95)}
+.lp.x2::after{content:'';position:absolute;inset:0;border:2px solid #FFFCF2;border-radius:3px}
+.lampkey{border:0;background:none;padding:4px 0;margin:-8px 0 -12px;align-items:center;font-family:inherit;line-height:1.45}
+.lampkey[hidden]{display:none}
+.lampkey u{font-weight:600;text-underline-offset:3px}
+#lights{scroll-margin-top:4px}
+.lampcs{display:flex;flex-wrap:wrap;gap:7px 10px;margin-top:6px}
+.lampcs:empty{display:none}
+.tie{display:inline-flex;flex-wrap:wrap;align-items:center;gap:6px 7px}
+.tie em{font-style:normal;font-size:13.5px;color:var(--ink-soft)}
+.lampc{display:inline-flex;align-items:center;gap:6px;min-height:38px;padding:3px 12px 3px 6px;border:2px solid #1D1650;border-radius:11px;background:#2F2785;color:#FFFCF2;font-family:var(--display);font-weight:700;font-size:15px;line-height:1.1;position:relative}
+.lampc b{display:grid;place-items:center;min-width:24px;height:24px;padding:0 3px;border-radius:7px;background:rgba(255,255,255,.16);font-weight:800;font-size:14px;line-height:1}
+.lampc.on{background:#FFB627;color:#1D1650}
+.lampc.on b{background:#1D1650;color:#FFD25E}
+.lampc i{font-style:normal;font-weight:800;margin-left:-2px}
+.lampc.x2::after{content:'';position:absolute;inset:0;border:2px solid #FFFCF2;border-radius:8px;pointer-events:none}
+.lampc:active{transform:translateY(2px)}
+.swlist{margin-top:10px}
+.swrow{display:flex;gap:12px;padding:10px 0;border-top:1.5px dashed var(--ink-soft);border-top:1.5px dashed color-mix(in srgb,var(--line) 30%,transparent)}
+.swrow>.grow>b{display:block;font-family:var(--display);font-weight:700;font-size:16px;line-height:1.2}
+.swrow small{display:block;color:var(--ink-soft);font-size:13.5px;line-height:1.3}
+.runs{flex:none;height:max-content;border-radius:50%;box-shadow:0 0 0 2px var(--card),0 0 0 5px #FFB627}
+.runs .gem{display:grid}
+.swnext{font-family:var(--display);font-weight:700;font-size:16px;line-height:1.2;margin-top:4px;padding-top:12px;border-top:1.5px dashed var(--ink-soft);border-top:1.5px dashed color-mix(in srgb,var(--line) 30%,transparent)}
+.lampl{display:flex;gap:11px;align-items:flex-start;background:var(--inset);border-radius:14px;padding:11px 13px}
+.lampl .lp{margin-top:3px}
+.lampl p{margin:0;font-size:15px;line-height:1.42}
+.tag.l{background:#FFB627;color:#1D1650}
+.sic>button{position:relative}
+.sic .hn{position:absolute;right:5px;bottom:3px;font-family:var(--display);font-weight:700;font-size:12px;line-height:1.1;color:var(--ink-soft)}
+.sic .hn i{font-style:normal;margin-left:3px}
+.sic .on{background:#FFB627;color:#1D1650}
+.sic .on .sg,.sic .on .hn{color:#1D1650}
+.sic .on .ascp{background:#1D1650;color:#FFD25E}
+.sic .on .dm{color:#06594E}
+.sic .on .dm.deb{color:#8E1D0E}
+
 /* ---- the phone app: own shell, install steps, private copy ---- */
 html{background:var(--ground);overscroll-behavior:none;-webkit-tap-highlight-color:transparent}
 body{overscroll-behavior:none;touch-action:manipulation}

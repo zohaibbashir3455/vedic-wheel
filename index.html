@@ -63,6 +63,7 @@
       <div class="boardwrap" id="boardwrap"><div class="board" id="board"></div>
         <button class="round tmb" id="tm-play" aria-label="Play time forward"><svg class="i-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.2v13.6L19 12z" fill="currentColor" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg><svg class="i-pause" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.5 6v12M15.5 6v12" stroke="currentColor" stroke-width="4" stroke-linecap="round"/></svg></button>
         <button class="round tmb" id="tm-speed" hidden></button></div>
+      <button class="legend lampkey" id="lampkey" data-lamps="1" aria-label="Which houses are switched on, and why" hidden></button>
       <div class="legend" id="legend"></div>
       <div class="card" id="tm">
         <div class="tm-top"><div class="grow"><span class="tm-when" id="tm-when"></span><span class="sub" id="tm-off"></span></div><label class="chip datechip"><span class="sr">Go to a date</span><input type="date" id="tm-date"></label></div>
@@ -76,6 +77,7 @@
         </div>
         <div class="chips" id="tm-jumps" style="margin-top:10px"></div>
       </div>
+      <div class="card" id="lights" hidden></div>
       <div class="card" id="plain"></div>
       <div class="card" id="heads"></div>
       <div class="card" id="guide"></div>

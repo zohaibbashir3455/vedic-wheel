@@ -1,6 +1,6 @@
 /* Vedic Wheel, the copy that works without internet. VERSION changes with every build. A new version is fetched in full,
    next to the one in use, and takes over when the app is started again or when "Update" is tapped. */
-const VERSION='0e26ea6068',OURS='vedic-wheel-',CACHE=OURS+VERSION,FILES=["./", "app.css", "app.js", "manifest.webmanifest", "icons/icon-180.png", "icons/icon-192.png", "fonts/baloo-2-latin-500-normal.woff2", "fonts/baloo-2-latin-600-normal.woff2", "fonts/baloo-2-latin-700-normal.woff2", "fonts/baloo-2-latin-800-normal.woff2", "fonts/mukta-latin-400-normal.woff2", "fonts/mukta-latin-500-normal.woff2", "fonts/mukta-latin-600-normal.woff2", "fonts/mukta-latin-700-normal.woff2"];
+const VERSION='b21dcf55f1',OURS='vedic-wheel-',CACHE=OURS+VERSION,FILES=["./", "app.css", "app.js", "manifest.webmanifest", "icons/icon-180.png", "icons/icon-192.png", "fonts/baloo-2-latin-500-normal.woff2", "fonts/baloo-2-latin-600-normal.woff2", "fonts/baloo-2-latin-700-normal.woff2", "fonts/baloo-2-latin-800-normal.woff2", "fonts/mukta-latin-400-normal.woff2", "fonts/mukta-latin-500-normal.woff2", "fonts/mukta-latin-600-normal.woff2", "fonts/mukta-latin-700-normal.woff2"];
 self.addEventListener('install',e=>e.waitUntil((async()=>{const c=await caches.open(CACHE);
  await Promise.all(FILES.map(async f=>{const r=await fetch(new Request(f,{cache:'reload'}));if(!r.ok)throw new Error(f+': '+r.status);await c.put(f,r)}))})()));
 /* only this app's own older copies are removed: other sites on the same address keep theirs */
