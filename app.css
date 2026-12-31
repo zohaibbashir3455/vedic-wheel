@@ -538,6 +538,23 @@ h4.ock{font-size:16.5px;margin-top:16px;padding-top:12px;border-top:1.5px dashed
 .legend i.k-now{width:3px;border-radius:0;background:var(--accent)}
 .say-card.todo{background:var(--card)}
 .say-card.todo p+p{margin-top:6px}
+/* the year */
+.say-card.ylead{background:var(--shift-bg);color:var(--shift-fg);margin-top:0}
+.say-card.ylead .lvl{color:inherit}
+.say-card.ylead>b{font-size:19px;margin-bottom:6px}
+.yh{font-family:var(--display);font-weight:700;font-size:17px;line-height:1.2;margin:18px 0 0}
+.ysub>div{padding:10px 0;border-bottom:1.5px dashed var(--ink-soft)}
+.ysub>div>b{font-family:var(--display);font-size:15px}
+.ysub p{font-size:14.5px;line-height:1.4;margin-top:5px}
+.ybar{position:relative;height:16px;margin-top:4px;border-radius:8px;overflow:hidden;background:var(--inset);border:1.5px solid var(--line)}
+.ybar i{position:absolute;top:0;bottom:0;font:700 10.5px/13px var(--body);text-align:center}
+.ybar i.k-n{background:none}
+.ybar i.yx{background:var(--boost-fg)!important;color:var(--boost-bg)}
+.ysub+.sub{margin:8px 0 14px}
+.yw{margin-top:12px;padding-left:11px;border-left:3px solid var(--line)}
+.yw+p{margin-top:12px}
+.yw .ylk{margin-top:8px;font-weight:700}
+.tk .yw dl.kv{margin-top:4px}
 .talkbtns{display:flex;gap:9px;margin-top:11px}
 .talkbtns .btn{flex:1;min-width:0;padding-left:6px;padding-right:6px}
 .now3 p{font-size:15.5px;line-height:1.5}
